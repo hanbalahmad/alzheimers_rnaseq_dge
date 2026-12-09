@@ -1,4 +1,4 @@
-# Real NCBI Alzheimer's Disease RNA-Seq Differential Gene Expression (DGE) Pipeline
+#  Alzheimer's Disease RNA-Seq Differential Gene Expression (DGE) Pipeline
 
 A computational transcriptomics pipeline analyzing gene expression count matrices (post-mortem Alzheimer's disease brain tissue vs. age-matched controls) to perform sample quality control, CPM normalization, statistical hypothesis testing (Welch's t-test), Benjamini-Hochberg FDR correction, and transcriptomic profiling.
 
